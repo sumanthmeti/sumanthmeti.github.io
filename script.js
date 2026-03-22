@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ── Intersection Observer ──
-    const observerOptions = { threshold: 0.2, rootMargin: '0px 0px -50px 0px' };
+    const observerOptions = { threshold: 0.05, rootMargin: '0px 0px 0px 0px' };
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -138,6 +138,18 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('section').forEach(section => {
         observer.observe(section);
     });
+
+    // ── Fallback: make all sections visible after 2s in case observer fails ──
+    setTimeout(() => {
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('visible');
+        });
+        if (!counterAnimated) {
+            counterAnimated = true;
+            animateCounters();
+        }
+        animateSkillBars();
+    }, 2000);
 
     // ── Back to Top ──
     const backToTop = document.getElementById('backToTop');
@@ -226,10 +238,8 @@ document.addEventListener('DOMContentLoaded', () => {
     animateParticles();
 
     // ── Fade-in Animation ──
-    const style = document.createElement('style');
-    style.textContent = `
-        section:not(#hero) { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
-        section.visible { opacity: 1; transform: translateY(0); }
-    `;
-    document.head.appendChild(style);
+    // Add animate class to sections (CSS handles the transition)
+    document.querySelectorAll('section:not(#hero)').forEach(section => {
+        section.classList.add('animate-on-scroll');
+    });
 });

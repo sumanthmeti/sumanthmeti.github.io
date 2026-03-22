@@ -1104,6 +1104,18 @@ footer {
     box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
 }
 
+/* ═══ SCROLL ANIMATIONS ═══ */
+section.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+section.animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* ═══ RESPONSIVE ═══ */
 @media (max-width: 1024px) {
     .skills-grid { grid-template-columns: repeat(2, 1fr); }
