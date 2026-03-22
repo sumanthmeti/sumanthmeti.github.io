@@ -134,22 +134,16 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    // Observe all sections
+    // Observe all sections for counters and skill bars
     document.querySelectorAll('section').forEach(section => {
         observer.observe(section);
     });
 
-    // ── Fallback: make all sections visible after 2s in case observer fails ──
+    // Trigger counters and skill bars immediately as fallback
     setTimeout(() => {
-        document.querySelectorAll('section').forEach(section => {
-            section.classList.add('visible');
-        });
-        if (!counterAnimated) {
-            counterAnimated = true;
-            animateCounters();
-        }
+        if (!counterAnimated) { counterAnimated = true; animateCounters(); }
         animateSkillBars();
-    }, 2000);
+    }, 1500);
 
     // ── Back to Top ──
     const backToTop = document.getElementById('backToTop');
@@ -237,9 +231,5 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     animateParticles();
 
-    // ── Fade-in Animation ──
-    // Add animate class to sections (CSS handles the transition)
-    document.querySelectorAll('section:not(#hero)').forEach(section => {
-        section.classList.add('animate-on-scroll');
-    });
+    // All sections visible by default — no fade-in animation
 });
