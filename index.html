@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sumanth Metimath - Machine Learning Engineer & Data Scientist. 2+ years building production-grade AI/ML systems, LLM applications, and agentic AI workflows.">
+    <meta name="keywords" content="Sumanth Metimath, Machine Learning, Data Scientist, AI Engineer, LLM, RAG, GenAI, Portfolio">
+    <meta name="author" content="Sumanth Metimath">
+    <title>Sumanth Metimath | ML Engineer & Data Scientist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SM</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-greeting">Hello, I'm</div>
+            <h1 class="hero-name">Sumanth Metimath</h1>
+            <div class="hero-titles">
+                <span class="typed-text" id="typedText"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description">
+                Building production-grade AI/ML systems, LLM-powered applications, and agentic AI workflows
+                that transform data into actionable intelligence.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="91">0</span><span class="stat-percent">%</span>
+                    <span class="stat-label">Best Model AUC</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="1">0</span><span class="stat-m">M+</span>
+                    <span class="stat-label">Records Processed</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead">
+                        I'm a <strong>Machine Learning Engineer and Data Scientist</strong> with 2+ years of industry
+                        experience building production-grade AI/ML systems, LLM-powered applications, and agentic AI workflows.
+                    </p>
+                    <p>
+                        My work spans the full ML lifecycle &mdash; from data pipelines processing 1M+ records weekly at
+                        <strong>Capgemini Engineering</strong>, to building RAG systems and multi-agent AI workflows as a
+                        <strong>Graduate Research Assistant at Clarkson University</strong>.
+                    </p>
+                    <p>
+                        I specialize in translating business requirements into data-driven solutions using predictive modeling,
+                        NLP, and generative AI. With a strong foundation in project management and cross-functional collaboration,
+                        I bridge the gap between technical implementation and business impact.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-brain"></i>
+                            <div>
+                                <h4>AI/ML Systems</h4>
+                                <p>End-to-end ML pipelines, model training, evaluation, and deployment</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-robot"></i>
+                            <div>
+                                <h4>GenAI & LLMs</h4>
+                                <p>RAG systems, fine-tuning, prompt engineering, agentic workflows</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-cloud"></i>
+                            <div>
+                                <h4>MLOps & Cloud</h4>
+                                <p>Docker, CI/CD, AWS SageMaker, GCP, MLflow, model monitoring</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>Business Analytics</h4>
+                                <p>Power BI dashboards, A/B testing, stakeholder communication</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="info-card">
+                        <h3>Quick Info</h3>
+                        <ul class="info-list">
+                            <li><i class="fas fa-user"></i><span>Sumanth Ashok Metimath</span></li>
+                            <li><i class="fas fa-map-marker-alt"></i><span>Potsdam, NY (Ready to Relocate)</span></li>
+                            <li><i class="fas fa-graduation-cap"></i><span>M.S. Data Science, Clarkson University</span></li>
+                            <li><i class="fas fa-briefcase"></i><span>ML Engineer & Data Scientist</span></li>
+                            <li><i class="fas fa-language"></i><span>English, Hindi, Kannada</span></li>
+                        </ul>
+                        <div class="info-links">
+                            <a href="https://github.com/sumanthmeti" target="_blank" class="info-link"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="https://www.linkedin.com/in/sumanth-ashok-metimath" target="_blank" class="info-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            <a href="mailto:sumanthmeti331@gmail.com" class="info-link"><i class="fas fa-envelope"></i> Email</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Graduate Research Assistant &mdash; ML Engineer</h3>
+                                <h4><i class="fas fa-building"></i> Clarkson University</h4>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Potsdam, NY</span>
+                            </div>
+                            <span class="timeline-date">Jul 2025 &ndash; Present</span>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>
+                                <strong>Architected</strong> modular ML and LLM-driven analytical workflows processing
+                                <span class="metric">50K+ structured records</span>, accelerating research output delivery by
+                                <span class="metric">30%</span>.
+                            </li>
+                            <li>
+                                <strong>Engineered</strong> end-to-end inference pipelines converting 5 research prototypes into
+                                containerized AI microservices using Docker and FastAPI, cutting deployment time from
+                                <span class="metric">2 weeks to 3 days</span>.
+                            </li>
+                            <li>
+                                <strong>Developed</strong> RAG-based analytical assistants with FAISS vector search and embeddings,
+                                enabling researchers to query <span class="metric">8,000+ documents</span> with
+                                <span class="metric">90% retrieval accuracy</span>.
+                            </li>
+                            <li>
+                                <strong>Optimized</strong> REST API integrations for model serving, reducing inference latency to
+                                <span class="metric">&lt;200ms</span> and supporting <span class="metric">500+ concurrent requests/min</span>.
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">LangChain</span>
+                            <span class="tag">FAISS</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">RAG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Associate Software Engineer / Data Scientist</h3>
+                                <h4><i class="fas fa-building"></i> Capgemini Engineering</h4>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bangalore, India</span>
+                            </div>
+                            <span class="timeline-date">Aug 2022 &ndash; Aug 2024</span>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>
+                                <strong>Constructed</strong> scalable Python + SQL data pipelines ingesting and transforming
+                                <span class="metric">1M+ telecom network records weekly</span>, enabling predictive maintenance
+                                models that reduced unplanned outages by <span class="metric">15%</span>.
+                            </li>
+                            <li>
+                                <strong>Trained</strong> regression and time-series forecasting models with Optuna hyperparameter
+                                tuning and 5-fold cross-validation, improving forecast accuracy by <span class="metric">18%</span>
+                                over baseline.
+                            </li>
+                            <li>
+                                <strong>Delivered</strong> interactive Power BI dashboards surfacing AI-driven KPIs to 3 business
+                                units, directly informing <span class="metric">$2M+</span> in resource allocation decisions.
+                            </li>
+                            <li>
+                                <strong>Streamlined</strong> analytics and reporting workflows through Python automation,
+                                eliminating <span class="metric">40% of manual effort (~20 hours/week)</span> while leading code
+                                reviews in Agile sprints.
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">XGBoost</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Agile/Scrum</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">End-to-end AI/ML systems built from data pipelines to deployed inference services</p>
+
+            <!-- Project 1 -->
+            <div class="project-card" data-category="genai">
+                <div class="project-badge">GenAI / NLP</div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        <i class="fas fa-search"></i> Enterprise RAG-Powered Knowledge Assistant
+                    </h3>
+                    <p class="project-description">
+                        Production-ready Retrieval-Augmented Generation system enabling contextual question answering
+                        over 10,000+ enterprise documents. Uses recursive chunking, sentence-transformer embeddings,
+                        and FAISS vector indexing for sub-second similarity search with conversation memory.
+                    </p>
+                    <div class="project-metrics">
+                        <div class="project-metric">
+                            <span class="project-metric-value">92%</span>
+                            <span class="project-metric-label">Retrieval Relevance</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">35%</span>
+                            <span class="project-metric-label">Hallucination Reduction</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">200+</span>
+                            <span class="project-metric-label">Concurrent Users</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">&lt;300ms</span>
+                            <span class="project-metric-label">P95 Latency</span>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h4>Key Implementation Details</h4>
+                        <ul>
+                            <li><strong>Document Processing:</strong> Recursive text chunking (512 tokens, 50 overlap) with metadata extraction supporting PDF, TXT, and DOCX formats</li>
+                            <li><strong>Embeddings:</strong> all-MiniLM-L6-v2 sentence-transformer with FAISS IndexFlatIP for dense vector similarity search</li>
+                            <li><strong>Prompt Engineering:</strong> Context-aware templates with few-shot examples and retrieved passage injection, reducing hallucinations by 35%</li>
+                            <li><strong>Deployment:</strong> Containerized FastAPI app with token streaming, Prometheus metrics, and conversation memory for production reliability</li>
+                        </ul>
+                        <h4>Architecture</h4>
+                        <div class="architecture-diagram">
+Documents &rarr; Chunker &rarr; Embeddings &rarr; FAISS Index
+                                                    &darr;
+User Query &rarr; Embed &rarr; Vector Search &rarr; Top-K Retrieval
+                                                    &darr;
+                              Prompt Template + Context &rarr; LLM &rarr; Streamed Response
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">FAISS</span>
+                        <span class="tech-tag">OpenAI API</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Prometheus</span>
+                        <span class="tech-tag">Sentence-Transformers</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sumanthmeti/Projects/tree/main/01_Enterprise_RAG_Knowledge_Assistant" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" data-category="agentic">
+                <div class="project-badge">Agentic AI</div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        <i class="fas fa-network-wired"></i> Multi-Agent AI System for Automated Data Analysis
+                    </h3>
+                    <p class="project-description">
+                        Autonomous multi-agent pipeline using LangGraph with 4 specialized tool-calling agents
+                        for data ingestion, statistical analysis, visualization generation, and report synthesis.
+                        Features conditional routing, error recovery, and human-in-the-loop checkpoints.
+                    </p>
+                    <div class="project-metrics">
+                        <div class="project-metric">
+                            <span class="project-metric-value">4</span>
+                            <span class="project-metric-label">Specialized Agents</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">85%</span>
+                            <span class="project-metric-label">Stakeholder Approval</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">4hr&rarr;15min</span>
+                            <span class="project-metric-label">Analysis Turnaround</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">12</span>
+                            <span class="project-metric-label">Dataset Schemas</span>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h4>Key Implementation Details</h4>
+                        <ul>
+                            <li><strong>Agent 1 &mdash; Data Ingestion:</strong> Loads CSV, Excel, SQL data with schema detection, profiling, validation, and auto-cleaning</li>
+                            <li><strong>Agent 2 &mdash; Statistical Analysis:</strong> Descriptive statistics, correlation analysis, trend detection, hypothesis testing, anomaly detection</li>
+                            <li><strong>Agent 3 &mdash; Visualization:</strong> Auto-generates Plotly charts (bar, line, scatter, heatmap) with smart chart type selection</li>
+                            <li><strong>Agent 4 &mdash; Report Synthesis:</strong> LLM-powered executive summaries combining statistical findings with generated visualizations</li>
+                            <li><strong>Orchestration:</strong> LangGraph StateGraph with conditional routing, error recovery edges, and human-in-the-loop interrupts</li>
+                        </ul>
+                        <h4>Architecture</h4>
+                        <div class="architecture-diagram">
+Input Data &rarr; [Data Ingestion Agent] &rarr; Quality Gate
+                                                   &darr;
+              [Statistical Analysis Agent] &rarr; Findings
+                                                   &darr;
+              [Visualization Agent] &rarr; Charts &amp; Plots
+                                                   &darr;
+              [Report Synthesis Agent] &rarr; Executive Summary
+                         &uarr;
+                  Human-in-the-Loop Checkpoint
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">LangGraph</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">OpenAI</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Plotly</span>
+                        <span class="tech-tag">SQLAlchemy</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sumanthmeti/Projects/tree/main/02_Multi_Agent_AI_Data_Analysis" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" data-category="mlops">
+                <div class="project-badge">ML / MLOps</div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        <i class="fas fa-cogs"></i> Customer Churn Prediction with MLOps Pipeline
+                    </h3>
+                    <p class="project-description">
+                        Full-stack ML pipeline for telecom customer churn prediction with automated CI/CD,
+                        experiment tracking, and model monitoring. Features 45 engineered features across behavioral,
+                        temporal, and interaction categories with Optuna hyperparameter optimization.
+                    </p>
+                    <div class="project-metrics">
+                        <div class="project-metric">
+                            <span class="project-metric-value">91%</span>
+                            <span class="project-metric-label">AUC-ROC</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">500K</span>
+                            <span class="project-metric-label">Records Processed</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">45</span>
+                            <span class="project-metric-label">Engineered Features</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">$1.2M</span>
+                            <span class="project-metric-label">Projected Savings</span>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h4>Key Implementation Details</h4>
+                        <ul>
+                            <li><strong>Feature Engineering:</strong> 45 features across behavioral (usage patterns, call frequency), temporal (tenure buckets, monthly changes), and interaction categories</li>
+                            <li><strong>Model Training:</strong> Compared Logistic Regression, Random Forest, and XGBoost with Optuna HPO (50 trials each) and 5-fold stratified CV</li>
+                            <li><strong>Class Imbalance:</strong> SMOTE oversampling for minority class handling with stratified splitting</li>
+                            <li><strong>Explainability:</strong> SHAP analysis for feature importance and model interpretability</li>
+                            <li><strong>CI/CD Pipeline:</strong> GitHub Actions for automated validation, Docker containerization, and deployment to AWS SageMaker with A/B testing</li>
+                            <li><strong>Business Impact:</strong> Power BI dashboard quantifying churn risk by customer segment, projected to save $1.2M annually</li>
+                        </ul>
+                        <h4>Architecture</h4>
+                        <div class="architecture-diagram">
+Raw Data &rarr; Preprocessing &rarr; Feature Engineering (45 features)
+                                            &darr;
+Model Training (LR / RF / XGBoost) &larr; Optuna HPO &larr; MLflow Tracking
+                                            &darr;
+Evaluation (AUC, SHAP) &rarr; GitHub Actions CI/CD &rarr; Docker &rarr; SageMaker
+                                            &darr;
+                          Power BI Dashboard &rarr; Business Stakeholders
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">XGBoost</span>
+                        <span class="tech-tag">MLflow</span>
+                        <span class="tech-tag">Optuna</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">AWS SageMaker</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                        <span class="tech-tag">SHAP</span>
+                        <span class="tech-tag">Power BI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sumanthmeti/Projects/tree/main/03_Customer_Churn_MLOps_Pipeline" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card" data-category="llm">
+                <div class="project-badge">LLM / NLP</div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        <i class="fas fa-language"></i> Fine-Tuned LLM for Text Classification & Summarization
+                    </h3>
+                    <p class="project-description">
+                        QLoRA fine-tuned Llama-2-7B for multi-label support ticket classification (12 categories)
+                        and abstractive summarization. Outperforms GPT-4 zero-shot by 14% on domain-specific tasks
+                        with 3x inference throughput via vLLM batched serving.
+                    </p>
+                    <div class="project-metrics">
+                        <div class="project-metric">
+                            <span class="project-metric-value">89%</span>
+                            <span class="project-metric-label">Weighted F1</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">+14%</span>
+                            <span class="project-metric-label">vs GPT-4 Zero-shot</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">3x</span>
+                            <span class="project-metric-label">Throughput Gain</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">22%</span>
+                            <span class="project-metric-label">Resolution Time Cut</span>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h4>Key Implementation Details</h4>
+                        <ul>
+                            <li><strong>Quantization:</strong> 4-bit NF4 quantization via BitsAndBytes, reducing memory footprint by 75% while maintaining 97% of full-precision performance</li>
+                            <li><strong>LoRA Adapters:</strong> rank=16, alpha=32 with dropout=0.05 targeting q_proj, v_proj, k_proj, and o_proj attention layers</li>
+                            <li><strong>Training:</strong> SFTTrainer with gradient checkpointing, mixed precision (fp16), and Weights & Biases tracking across 20+ configurations</li>
+                            <li><strong>Classification:</strong> 12-category multi-label classification (Billing, Technical, Account, Shipping, Returns, etc.) on 50K domain-specific tickets</li>
+                            <li><strong>Summarization:</strong> Combined extractive (TF-IDF) + abstractive (LLM) pipeline with automated ticket routing based on category and urgency</li>
+                            <li><strong>Deployment:</strong> vLLM inference server on GCP Compute Engine with batched request handling for 3x throughput improvement</li>
+                        </ul>
+                        <h4>Architecture</h4>
+                        <div class="architecture-diagram">
+Support Tickets &rarr; Preprocessing &rarr; Prompt Formatting
+                                               &darr;
+Base Model (Llama-2-7B) + QLoRA (4-bit) + PEFT Adapters
+                                               &darr;
+                    SFTTrainer + W&amp;B Tracking &rarr; Fine-tuned Model
+                                               &darr;
+        vLLM Server (GCP) &rarr; Classification + Summarization API
+                                               &darr;
+                         Ticket Routing &rarr; Priority Queue &rarr; Support Agents
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Hugging Face</span>
+                        <span class="tech-tag">QLoRA</span>
+                        <span class="tech-tag">PEFT</span>
+                        <span class="tech-tag">Weights & Biases</span>
+                        <span class="tech-tag">vLLM</span>
+                        <span class="tech-tag">GCP</span>
+                        <span class="tech-tag">BitsAndBytes</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sumanthmeti/Projects/tree/main/04_FineTuned_LLM_Classification_Summarization" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card" data-category="cv">
+                <div class="project-badge">Computer Vision</div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        <i class="fas fa-eye"></i> Real-Time Face Recognition System
+                    </h3>
+                    <p class="project-description">
+                        Real-time computer vision pipeline for face detection and recognition using MTCNN and
+                        TensorFlow. Features FaceNet-style 128-dimensional embeddings, KNN/SVM-based identity
+                        matching, and a Flask REST API for production deployment.
+                    </p>
+                    <div class="project-metrics">
+                        <div class="project-metric">
+                            <span class="project-metric-value">96%</span>
+                            <span class="project-metric-label">Accuracy</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">5,000</span>
+                            <span class="project-metric-label">Training Images</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">50</span>
+                            <span class="project-metric-label">Identity Classes</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="project-metric-value">&lt;100ms</span>
+                            <span class="project-metric-label">Latency</span>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h4>Key Implementation Details</h4>
+                        <ul>
+                            <li><strong>Detection:</strong> MTCNN primary detector with OpenCV Haar cascade fallback, face alignment using eye landmarks</li>
+                            <li><strong>Embeddings:</strong> FaceNet-style CNN generating 128-dimensional face embeddings with cosine similarity matching</li>
+                            <li><strong>Recognition:</strong> KNN + SVM classifier with confidence thresholding and unknown face handling</li>
+                            <li><strong>Real-time Demo:</strong> OpenCV webcam integration with live detection overlay, FPS counter, and screenshot capability</li>
+                            <li><strong>API:</strong> Flask REST API with endpoints for detection, recognition, and identity registration supporting base64 and file uploads</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">MTCNN</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sumanthmeti/Projects/tree/main/05_RealTime_Face_Recognition" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Programming & Databases</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+                        <div class="skill-item"><span>SQL</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span>Pandas / NumPy</span><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+                        <div class="skill-item"><span>PySpark</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Machine Learning</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item"><span>Scikit-learn</span><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+                        <div class="skill-item"><span>XGBoost</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span>TensorFlow</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span>Time-Series Forecasting</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                    <h3>NLP & Generative AI</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item"><span>LangChain / LangGraph</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span>Hugging Face Transformers</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span>RAG / Embeddings / FAISS</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span>Fine-Tuning (QLoRA/PEFT)</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>MLOps & Cloud</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item"><span>Docker / Kubernetes</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span>AWS (S3, EC2, SageMaker)</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                        <div class="skill-item"><span>CI/CD (GitHub Actions)</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span>MLflow / Model Monitoring</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Data Visualization & BI</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item"><span>Power BI</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span>Matplotlib / Seaborn</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span>Plotly</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                        <div class="skill-item"><span>Tableau</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i class="fas fa-tasks"></i></div>
+                    <h3>Project Management</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item"><span>Agile / Scrum</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                        <div class="skill-item"><span>JIRA</span><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                        <div class="skill-item"><span>Stakeholder Communication</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                        <div class="skill-item"><span>Requirements Gathering</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon"><i class="fas fa-university"></i></div>
+                    <div class="education-info">
+                        <h3>Clarkson University</h3>
+                        <h4>M.S. in Data Science</h4>
+                        <p class="education-spec">Specialization: Machine Learning & LLM</p>
+                        <div class="education-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Potsdam, NY</span>
+                            <span><i class="fas fa-calendar"></i> 2024 &ndash; 2026</span>
+                            <span><i class="fas fa-star"></i> GPA: 3.7 / 4.0</span>
+                        </div>
+                        <div class="coursework">
+                            <h5>Relevant Coursework</h5>
+                            <div class="coursework-tags">
+                                <span>Machine Learning</span>
+                                <span>Data Engineering</span>
+                                <span>Big Data Systems</span>
+                                <span>Advanced SQL</span>
+                                <span>Project Management</span>
+                                <span>Data Visualization</span>
+                                <span>Statistical Modeling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon"><i class="fas fa-university"></i></div>
+                    <div class="education-info">
+                        <h3>Visvesvaraya Technological University</h3>
+                        <h4>B.E. in Electronics and Communication Engineering</h4>
+                        <div class="education-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Bangalore, India</span>
+                            <span><i class="fas fa-calendar"></i> Jul 2018 &ndash; May 2022</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-grid">
+                <a href="https://www.credential.net/ac4755d3-310d-41fd-9154-f0118e6d4f37#acc.1Xu0wKGE" target="_blank" class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Advanced Certificate Programme in Data Science</h3>
+                    <p class="cert-issuer">IIIT Bangalore</p>
+                    <p class="cert-date">July 2024</p>
+                    <span class="cert-verify">Verify Credential <i class="fas fa-external-link-alt"></i></span>
+                </a>
+                <a href="https://www.credly.com/badges/90e5a9c3-dbab-444f-9a81-b8a396fb707b/linked_in_profile" target="_blank" class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>McKinsey Forward Program</h3>
+                    <p class="cert-issuer">McKinsey & Company</p>
+                    <p class="cert-date">July 2025</p>
+                    <span class="cert-verify">Verify Credential <i class="fas fa-external-link-alt"></i></span>
+                </a>
+                <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/9BA9MB7FXPW8" target="_blank" class="cert-card">
+                    <div class="cert-icon"><i class="fab fa-aws"></i></div>
+                    <h3>AWS Fundamentals Specialization</h3>
+                    <p class="cert-issuer">Coursera</p>
+                    <p class="cert-date">July 2020</p>
+                    <p class="cert-id">ID: 9BA9MB7FXPW8</p>
+                    <span class="cert-verify">Verify Credential <i class="fas fa-external-link-alt"></i></span>
+                </a>
+                <a href="https://www.coursera.org/account/accomplishments/certificate/HEJ6NRS55XHX" target="_blank" class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Machine Learning for Business Professionals</h3>
+                    <p class="cert-issuer">Coursera</p>
+                    <p class="cert-date">July 2020</p>
+                    <p class="cert-id">ID: HEJ6NRS55XHX</p>
+                    <span class="cert-verify">Verify Credential <i class="fas fa-external-link-alt"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="section">
+        <div class="container">
+            <h2 class="section-title">Leadership & Activities</h2>
+            <div class="leadership-grid">
+                <div class="leadership-card">
+                    <div class="leadership-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>NSS Coordinator</h3>
+                    <p>Led community outreach initiatives coordinating 50+ volunteers for social impact events, organizing donation drives and awareness campaigns.</p>
+                </div>
+                <div class="leadership-card">
+                    <div class="leadership-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3>Event Coordinator & Head, IRIS Forum</h3>
+                    <p>Organized technical symposiums and workshops for 200+ attendees, managing budgets, vendor coordination, and cross-team logistics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">I'm actively looking for mid-level roles in Data Science, AI/ML Engineering, Business Analytics, and Project Management.</p>
+            <div class="contact-grid">
+                <a href="mailto:sumanthmeti331@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>sumanthmeti331@gmail.com</p>
+                </a>
+                <a href="tel:+13156037191" class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone (US)</h3>
+                    <p>+1 (315) 603-7191</p>
+                </a>
+                <a href="tel:+919108194527" class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone (India)</h3>
+                    <p>+91 9108194527</p>
+                </a>
+                <a href="https://github.com/sumanthmeti" target="_blank" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>github.com/sumanthmeti</p>
+                </a>
+                <a href="https://www.linkedin.com/in/sumanth-ashok-metimath" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>sumanth-ashok-metimath</p>
+                </a>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Potsdam, NY (Ready to Relocate)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Sumanth Metimath. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/sumanthmeti" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sumanth-ashok-metimath" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:sumanthmeti331@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
